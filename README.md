@@ -1,36 +1,49 @@
 ## Hi there 👋
 
-Ph.D. Researcher | AI Silicon Architect & Physical AI Pioneer
-Bridging Nanoscale Physics and Full-Stack AI Architecture to Redefine the Energy Economics of Intelligence.
+AI Silicon Architect & Physical AI Pioneer
+Bridging Electrical Engineering and AI Algorithms to Redefine the Energy Economics of Intelligence.
 
 --------------------------------------------------------------------------------
-🧠 Professional Mission: Breaking the "Power Wall"
-Current global AI infrastructure is fundamentally power-constrained. My research is dedicated to maximizing "Intelligence Density"—a critical industry metric defined by the intelligence delivered per unit of energy and silicon area. I focus on bypassing the von Neumann bottleneck through the hardware-software co-design of non-traditional compute paradigms.
+I am a Ph.D. researcher dedicated to the fusion of Electrical & Electronic Engineering and Advanced AI Algorithms. My work targets the fundamental "Power Wall" of modern computing by architecting a full-stack synergy between the laws of physics and the logic of intelligence.
+
+I believe the future of AI lies in a Reciprocal Symbiosis between Physics and Machine Learning—not just running software on silicon, but co-evolving them.
 
 --------------------------------------------------------------------------------
-🔬 Core Research Pillars
+🔬 Research Philosophy: The Physics-AI Nexus
+My research transcends the traditional von Neumann bottleneck by exploring two intertwined dimensions:
+
+Physical AI (Phy-for-AI): Developing brain-inspired, physics-compatible algorithms and hardware accelerators that break the scaling limits of traditional silicon. I focus on full-stack co-design where the algorithm understands the underlying hardware physics.
+
+AI for Physics (AI-for-Phy): Utilizing AI to discover new physical laws, simulate complex physical systems, and automate the design of next-generation hardware. This creates a feedback loop where AI helps build its own physical successor.
+
+--------------------------------------------------------------------------------
+🧬 Core Research Pillars
 ⚛️ Physics-for-AI: Hardware-Native Acceleration
-I leverage beyond-Moore physical phenomena to create compute architectures that run AI models more efficiently than general-purpose GPUs.
-• Neuromorphic Computing: Implementing sparse, event-driven algorithms that mimic biological efficiency to solve the "Memory Wall."
-• Superconducting Electronics: Developing zero-resistance logic for Extreme Environment Edge AI (Space, 6G, Subsea), providing a strategic moat where traditional silicon reaches thermal limits.
-• XPU (Specialized Accelerator) Design: Architecting custom arrays that delete legacy redundancies (like traditional ISPs) to achieve radical simplicity and throughput.
-🧬 AI-for-Physics: Accelerating the Discovery Cycle
-I apply deep learning to optimize the very hardware and materials required for future computing.
-• Semiconductor Design Optimization: Using AI-driven simulations to enhance lithography, fab layout, and thermal management (aligned with Foundry 2.0 trends).
-• Material Discovery: Utilizing generative models to screen and predict the performance of new nanoscale materials and polymers for high-performance ICs.
+Full-Stack Co-Design: Engineering sparse, event-driven neuromorphic algorithms alongside hardware that reflects biological efficiency.
+
+Emerging Electronics: Leveraging Low-Dimensional Materials and Superconducting Electronics to build logic for extreme environments (Edge AI, Space, 6G), providing a strategic moat where CMOS reaches its thermal limits.
+
+Physics-Compatible Algorithms: Designing new AI mathematical frameworks that are natively efficient on non-traditional physical substrates, moving beyond general-purpose GPU dependencies.
+
+🧪 AI-for-Physics: The Discovery Cycle
+Neural Physical Simulation: Applying deep learning to model and predict physical world behaviors with higher fidelity and lower computational cost.
+
+Autonomous Hardware Synthesis: Using generative AI to screen nanoscale materials and optimize semiconductor fab layouts (Foundry 2.0), effectively using AI to "evolve" the next generation of physical intelligence.
 
 --------------------------------------------------------------------------------
 🛠️ Current Research & Tangible Outputs
-• System-on-Board Validation: I have successfully developed and validated a Specialized Computing Array integrated with a custom Physical AI Learning Algorithm. This board-level prototype serves as a functional proof-of-concept for a next-generation AI chip.
-• Experimental Results: My current hardware-in-the-loop setup demonstrates significantly higher Perf/Watt and lower Inference Latency for complex reasoning tasks compared to equivalent FPGA and mobile-grade GPU implementations.
-• Superconducting Integration: Currently scaling my neuromorphic models to Superconducting Logic, targeting autonomous sensing and real-time AI processing in cryogenic and high-radiation environments.
+In-Memory Computing Optimization: Developing AI accelerators based on conventional memory devices, focusing on cross-layer optimization for hardware-aware training and inference.
+
+System Validation: Successfully validated a Physical-Perceptive AI system using general physical phenomena. My prototypes demonstrate order-of-magnitude advantages in energy efficiency and latency compared to mobile-grade GPUs/FPGAs.
+
+Next-Gen Integration: Currently exploring novel physical systems and integrated prototypes, along with supporting training schemes to enable end-to-end deployment on non-silicon-standard hardware.
 
 --------------------------------------------------------------------------------
-🚀 2026 Strategic Vision: Sovereign AI & Embodied Intelligence
-As the industry transitions from generative to Agentic and Physical AI, the demand for "Thinking Machines" that can reason and act within physical constraints will explode. My goal is to position my research at the heart of:
-• Sovereign AI Infrastructure: Building high-premium, energy-efficient national compute clusters that respect local physical and data mainframes.
-• Embodied Intelligence: Providing the "Brain" for autonomous robots (like Optimus or Waymo) requiring a 10x-40x improvement in intelligence-per-byte.
-• Agentic Digital Workforce: Supporting the multi-step reasoning chains and "long thinking" required for AI agents to automate complex industrial workflows.
+🚀 5-10 Year Strategic Vision: Beyond the Silicon Limit
+I am positioning my research at the heart of the "Physical AI" revolution, where the constraints of the physical world become the catalyst for the next leap in intelligence.
 
---------------------------------------------------------------------------------
-"The more you buy, the more you save—provided the underlying physics supports the scale."
+Sovereign AI Infrastructure: Enhancing national compute competitiveness by maximizing "Intelligence Density." In a resource-constrained world, energy efficiency is the ultimate form of digital sovereignty.
+
+High-Fidelity Embodied Intelligence: Redefining "Edge AI" for autonomous systems (Robotics/Waymo). By pushing the "Brain" closer to the physical sensor/actuator through hardware-native AI, we enable 10x-40x improvements in intelligence-per-watt.
+
+Closed-Loop Discovery: Transitioning toward AI agents that not only reason but also design and verify their own physical substrates, accelerating the cycle of physical discovery from years to days.
